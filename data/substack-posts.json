@@ -1,7 +1,14 @@
 {
-  "generatedAt": "2026-12-01T06:21:47.427848+00:00",
+  "generatedAt": "2026-12-05T06:14:14.489409+00:00",
   "source": "https://ccarazas.substack.com/feed",
   "posts": [
+    {
+      "title": "This Is What I Fought For",
+      "url": "https://ccarazas.substack.com/p/fighting-for-boring-life-after-emotional-abuse",
+      "excerpt": "A coffee pot, a green collar, and the four years it took to earn a boring morning.",
+      "date": "Dec 3, 2026",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/eda7389c-79d9-4f45-b78d-203abe15bc99_1732x908.png"
+    },
     {
       "title": "The Plymouth Sentinel and Canine Gazette- Sunday Edition, November 29, 1886(ish)",
       "url": "https://ccarazas.substack.com/p/the-plymouth-sentinel-and-canine-87c",
@@ -36,13 +43,6 @@
       "excerpt": "Extraordinary Intelligence Concerning Public Works, Private Afflictions & the Final Three Feet Between a Dog and Her Dinner",
       "date": "Nov 15, 2026",
       "image": "https://substack-post-media.s3.amazonaws.com/public/images/7184fdcf-2cb2-450e-87e9-06460dc782b1_1600x896.jpeg"
-    },
-    {
-      "title": "Who Are You When You Stop Performing?",
-      "url": "https://ccarazas.substack.com/p/who-are-you-when-you-stop-performing",
-      "excerpt": "On autistic masking, people-pleasing, identity, and the exhausting business of becoming acceptable to everyone except yourself.",
-      "date": "Nov 15, 2026",
-      "image": "https://api.substack.com/feed/podcast/224798070/ff52244f33dfced61348022b9b500810.mp3"
     }
   ]
 }
